@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-pattern-cards",
+  "version": "0.1.0",
+  "description": "Select the missing symbol in a decorative repeating card sequence and get a deterministic result.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "pattern-cards.css",
+    "pattern-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "pattern-cards"
+  }
+}
