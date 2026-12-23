@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-travel-packing",
+  "version": "0.1.0",
+  "description": "Allocate fictional luggage points across sample travel belongings while preserving a maximum capacity.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "travel-packing.css",
+    "travel-packing.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "travel-packing"
+  }
+}
