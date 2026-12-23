@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-borrowing-due",
+  "version": "0.1.0",
+  "description": "Calculate a fictional due date from the borrowing date and loan duration in days.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "borrowing-due.css",
+    "borrowing-due.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "borrowing-due"
+  }
+}
