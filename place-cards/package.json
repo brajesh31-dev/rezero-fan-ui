@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-place-cards",
+  "version": "0.1.0",
+  "description": "Assign fictional estate guests to numbered place cards, reject duplicate names and release places.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "place-cards.css",
+    "place-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "place-cards"
+  }
+}
