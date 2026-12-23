@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-archive-diff",
+  "version": "0.1.0",
+  "description": "Compare two fictional archive snapshots and display added, removed and shared items.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "archive-diff.css",
+    "archive-diff.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "archive-diff"
+  }
+}
