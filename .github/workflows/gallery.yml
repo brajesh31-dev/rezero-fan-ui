@@ -12,7 +12,7 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -20,7 +20,9 @@ jobs:
       - name: Install browser test runtime
         run: |
           npm install --prefix "$RUNNER_TEMP/rezero-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
-          "$RUNNER_TEMP/rezero-browser/node_modules/.bin/playwright" install --with-deps --only-shell chromium
+          # GitHub-hosted Ubuntu already includes the Chromium runtime libraries.
+          # Avoid a full apt upgrade/font download on every verification run.
+          "$RUNNER_TEMP/rezero-browser/node_modules/.bin/playwright" install --only-shell chromium
       - name: Verify browser and gallery
         run: |
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/rezero-browser/node_modules/playwright"
