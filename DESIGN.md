@@ -1,0 +1,3 @@
+# Re:ZERO -Starting Life in Another World- visual language
+
+Twilight blue-purple, silver, ivory and antique brass form a framed estate archive, ornamental glass and antique parchment. Each chapter includes original fan-inspired art and a live local model; the first journal reorders illustrated schedule slips, creates version snapshots, branches from earlier versions and undoes changes while preserving saved versions. Peaceful everyday fiction only, no real records or external actions. Reversible actions, keyboard-operable controls, safe text rendering, no external requests and responsive layouts support 930, 390 and 320 px widths. Local exports are user-triggered.
