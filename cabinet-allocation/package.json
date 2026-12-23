@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-cabinet-allocation",
+  "version": "0.1.0",
+  "description": "Assign one fictional scroll to any empty cabinet slot, reject duplicate storage, and release slots.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "cabinet-allocation.css",
+    "cabinet-allocation.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "cabinet-allocation"
+  }
+}
