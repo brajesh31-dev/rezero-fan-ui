@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-retrospective-journal",
+  "version": "0.1.0",
+  "description": "Reorder illustrated peaceful schedule cards, save named snapshots, restore earlier branches and undo the last change without deleting saved history.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "retrospective-journal.css",
+    "retrospective-journal.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "retrospective-journal"
+  }
+}
