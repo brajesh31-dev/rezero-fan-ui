@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-spine-sort",
+  "version": "0.1.0",
+  "description": "Sort colorful fictional book spines by height or alphabetical title; change the display direction.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "spine-sort.css",
+    "spine-sort.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "spine-sort"
+  }
+}
