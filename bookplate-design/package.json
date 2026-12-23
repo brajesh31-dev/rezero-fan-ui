@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-bookplate-design",
+  "version": "0.1.0",
+  "description": "Design a fictional decorative bookplate with a live border, emblem and editable label.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "bookplate-design.css",
+    "bookplate-design.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "bookplate-design"
+  }
+}
