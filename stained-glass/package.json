@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-stained-glass",
+  "version": "0.1.0",
+  "description": "Color individual geometric window cells using a palette, mirror each stroke optionally and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "stained-glass.css",
+    "stained-glass.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "stained-glass"
+  }
+}
