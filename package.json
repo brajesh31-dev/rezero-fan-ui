@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/rezero-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional twilight estate archive components inspired by Re:ZERO -Starting Life in Another World-, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "retrospective-journal",
+    "archive-diff",
+    "calendar-compare",
+    "hour-cards",
+    "memory-journal",
+    "library-catalog",
+    "spine-sort",
+    "borrowing-due",
+    "cabinet-allocation",
+    "bookplate-design",
+    "terrace-planter",
+    "tea-tray",
+    "bouquet-balance",
+    "garden-routes",
+    "pressed-flower",
+    "travel-packing",
+    "itinerary-clock",
+    "guest-table",
+    "place-cards",
+    "ribbon-rosette",
+    "constellation-chart",
+    "stained-glass",
+    "pattern-cards",
+    "star-calendar",
+    "charm-matching"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "estate-archive",
+    "estate-tools",
+    "decorative-puzzles",
+    "accessibility"
+  ]
+}
