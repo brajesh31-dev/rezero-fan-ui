@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-constellation-chart",
+  "version": "0.1.0",
+  "description": "Connect decorative fictional stars without duplicating a connection, and undo the most recent line.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "constellation-chart.css",
+    "constellation-chart.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "constellation-chart"
+  }
+}
