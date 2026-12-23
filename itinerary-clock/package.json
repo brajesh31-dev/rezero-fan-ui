@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-itinerary-clock",
+  "version": "0.1.0",
+  "description": "Calculate a fictional trip arrival from departure, travel duration and selected stop time.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "itinerary-clock.css",
+    "itinerary-clock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "itinerary-clock"
+  }
+}
