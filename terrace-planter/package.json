@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-terrace-planter",
+  "version": "0.1.0",
+  "description": "Place fictional decorative flowers in six terrace planters; update color pattern and clear each position.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "terrace-planter.css",
+    "terrace-planter.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "terrace-planter"
+  }
+}
