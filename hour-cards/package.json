@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-hour-cards",
+  "version": "0.1.0",
+  "description": "Allocate a peaceful fictional day into hour blocks, show overlap and remove bookings.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "hour-cards.css",
+    "hour-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "hour-cards"
+  }
+}
