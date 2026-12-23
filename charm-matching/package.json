@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-charm-matching",
+  "version": "0.1.0",
+  "description": "Reveal decorative charm cards in pairs, match four symbols and reset or hide unmatched cards.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "charm-matching.css",
+    "charm-matching.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "charm-matching"
+  }
+}
