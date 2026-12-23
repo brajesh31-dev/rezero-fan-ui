@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-calendar-compare",
+  "version": "0.1.0",
+  "description": "Compare two fictional travel dates with the exact elapsed days and overlapping month view.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "calendar-compare.css",
+    "calendar-compare.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "calendar-compare"
+  }
+}
