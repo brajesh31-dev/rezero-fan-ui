@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-library-catalog",
+  "version": "0.1.0",
+  "description": "Filter fictional estate library titles by genre and publication era, and see the exact match count.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "library-catalog.css",
+    "library-catalog.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "library-catalog"
+  }
+}
