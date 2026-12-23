@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-bouquet-balance",
+  "version": "0.1.0",
+  "description": "Adjust a fictional flower arrangement by three flower counts and view live proportions and total.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "bouquet-balance.css",
+    "bouquet-balance.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "bouquet-balance"
+  }
+}
