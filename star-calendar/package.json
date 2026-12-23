@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/rezero-star-calendar",
+  "version": "0.1.0",
+  "description": "Toggle decorative stars in a 3\u00d73 calendar cross puzzle; pressing one square flips its orthogonal neighbors.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "star-calendar.css",
+    "star-calendar.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rezero-fan-ui.git",
+    "directory": "star-calendar"
+  }
+}
