@@ -1,0 +1,35 @@
+name: Accessibility issue
+description: Report keyboard, focus, contrast, motion or assistive-technology barriers
+title: "[Accessibility]: "
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component and revision
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Keyboard / focus
+        - Label or status announcement
+        - Contrast / readability
+        - Motion
+        - Responsive layout
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction and expected accessible behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, viewport and assistive technology (if applicable)
+    validations:
+      required: true
