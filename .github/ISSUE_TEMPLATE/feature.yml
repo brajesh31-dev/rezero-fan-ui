@@ -1,0 +1,22 @@
+name: Improvement proposal
+description: Suggest a useful component/documentation improvement
+title: "[Proposal]: "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: User need and existing limitation
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Specific proposed interaction or outcome
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: How the improvement could be tested
+    validations:
+      required: true
