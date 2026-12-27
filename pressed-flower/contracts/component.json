@@ -1,0 +1,73 @@
+{
+  "component": "pressed-flower",
+  "baseline": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "package": "@brajesh31-dev/rezero-pressed-flower",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "petals": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "4",
+        "max": "12",
+        "value": "6"
+      }
+    },
+    "color": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#9c80c9",
+          "label": "Violet"
+        },
+        {
+          "value": "#d19cae",
+          "label": "Rose"
+        },
+        {
+          "value": "#d8c79d",
+          "label": "Gold"
+        }
+      ]
+    },
+    "leaves": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox",
+        "checked": null
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "flower-art": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 260 240",
+        "aria-label": "Decorative illustrated flower"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "petals": "input: decorative petal count",
+    "color": "input: selected petal fill",
+    "leaves": "input: toggle fixed two leaves"
+  },
+  "runtime": "pressed-flower.js",
+  "illustration": "assets/pressed-flower.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
