@@ -1,0 +1,72 @@
+{
+  "component": "travel-packing",
+  "baseline": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "package": "@brajesh31-dev/rezero-travel-packing",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "item": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "3",
+          "label": "Books \u00b7 3"
+        },
+        {
+          "value": "2",
+          "label": "Blanket \u00b7 2"
+        },
+        {
+          "value": "1",
+          "label": "Notebook \u00b7 1"
+        }
+      ]
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "pack": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "meter": {
+      "tag": "progress",
+      "attributes": {
+        "class": "meter",
+        "max": "12",
+        "value": "0"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "item": "read fictional selected label/points on Pack",
+    "add": "click: append if within12 toy points",
+    "reset": "click: empty list"
+  },
+  "runtime": "travel-packing.js",
+  "illustration": "assets/travel-packing.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
