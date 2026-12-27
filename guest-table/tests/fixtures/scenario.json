@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "component": "guest-table",
+  "scenario": "Source-specific Guest Table native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "17 GUESTS / 4 TABLES"
+    },
+    {
+      "kind": "text",
+      "selector": "#tables .card:first-child strong",
+      "expected": "Table 1 \u00b7 5"
+    },
+    {
+      "kind": "count",
+      "selector": "#tables .card",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#guests",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 GUESTS / 4 TABLES"
+        },
+        {
+          "kind": "text",
+          "selector": "#tables .card:last-child strong",
+          "expected": "Table 4 \u00b7 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#tables-count",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 GUESTS / 1 TABLES"
+        },
+        {
+          "kind": "text",
+          "selector": "#tables .card strong",
+          "expected": "Table 1 \u00b7 2"
+        }
+      ]
+    }
+  ]
+}
