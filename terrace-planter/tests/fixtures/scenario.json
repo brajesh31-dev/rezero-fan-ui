@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "component": "terrace-planter",
+  "sourceSha256": "4c7507317de3559e656241369d3147eb3072ba2edf45d2e87e57cb35690363f9",
+  "scenario": "Six decorative slots. Click empty writes chosen invented flower; occupied clears irrespective of current selection. To change flower clear then fill. Duplicate colors allowed, reset empties all. No real horticulture, plant identification, physical advice or actual terrace.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/6 PLANTED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Planter 1: empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 PLANTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#flower",
+        "value": "rose"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 PLANTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Planter 1: violet"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 PLANTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Planter 1: empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 PLANTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 PLANTED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
