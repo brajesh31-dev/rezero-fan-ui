@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "component": "star-calendar",
+  "scenario": "Source-specific Star Calendar native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 LIT"
+    },
+    {
+      "kind": "count",
+      "selector": "#calendar button",
+      "expected": 9
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#calendar button:nth-child(5)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SOLVED"
+        },
+        {
+          "kind": "count",
+          "selector": "#calendar button[aria-pressed=\"true\"]",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#calendar button:nth-child(5)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 LIT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SOLVED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 LIT"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
