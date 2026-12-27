@@ -16,7 +16,7 @@
 - [Worked chapter recipes](#worked-chapter-recipes)
 - [Local installation commands](#local-installation-commands)
 - [Strict package inventory](docs/PACKAGES.md)
-- [Proposed strict code-only edition](#proposed-strict-code-only-edition)
+- [Verified strict code-only edition](#verified-strict-code-only-edition)
 - [Architecture and integration](#architecture-and-integration)
 - [Interaction and accessibility](#interaction-and-accessibility)
 - [Verification and deployment](#verification-and-deployment)
@@ -47,35 +47,35 @@ Open `http://127.0.0.1:8000/` for the gallery or a component folder such as `htt
 
 ## Component catalog
 
-All original standalone source and 26 existing illustration references remain. The original local manifests are illustrated packages, not public availability. Proposed strict v0.1.0 holds Retrospective Journal intact because its named runtime and fixed CSS artwork depend on original source. Place Cards runtime is generic but host must supply neutral options rather than reproducing named source HTML values.
+All original standalone source and 26 existing illustration references remain. The original local manifests are illustrated packages, not public availability. Verified GitHub strict v0.1.0 holds Retrospective Journal intact because its named runtime and fixed CSS artwork depend on original source. Place Cards runtime is generic but host must supply neutral options rather than reproducing named source HTML values.
 
-| Chapter | Source and existing illustration | Local model | Strict candidate |
+| Chapter | Source and existing illustration | Local model | Verified GitHub code-only |
 |---|---|---|---|
 | Archive | ![Existing Retrospective Journal illustration](retrospective-journal/assets/retrospective-journal.webp) [Retrospective Journal](retrospective-journal/) | Reorder illustrated peaceful schedule cards, save named snapshots, restore earlier branches and undo the last change without deleting saved history. | Source-only (fixed artwork and names) |
-| Archive | ![Existing Archive Diff illustration](archive-diff/assets/archive-diff.webp) [Archive Diff](archive-diff/) | Compare two fictional archive snapshots and display added, removed and shared items. | @brajesh31-dev/rezero-archive-diff@0.1.0 candidate |
-| Archive | ![Existing Calendar Compare illustration](calendar-compare/assets/calendar-compare.webp) [Calendar Compare](calendar-compare/) | Compare two fictional travel dates with the exact elapsed days and overlapping month view. | @brajesh31-dev/rezero-calendar-compare@0.1.0 candidate |
-| Archive | ![Existing Hour Cards illustration](hour-cards/assets/hour-cards.webp) [Hour Cards](hour-cards/) | Allocate a peaceful fictional day into hour blocks, show overlap and remove bookings. | @brajesh31-dev/rezero-hour-cards@0.1.0 candidate |
-| Archive | ![Existing Memory Journal illustration](memory-journal/assets/memory-journal.webp) [Memory Journal](memory-journal/) | Write fictional estate notes, keep them in chronological order and download a local plain text journal. | @brajesh31-dev/rezero-memory-journal@0.1.0 candidate |
-| Library | ![Existing Library Catalog illustration](library-catalog/assets/library-catalog.webp) [Library Catalog](library-catalog/) | Filter fictional estate library titles by genre and publication era, and see the exact match count. | @brajesh31-dev/rezero-library-catalog@0.1.0 candidate |
-| Library | ![Existing Spine Sort illustration](spine-sort/assets/spine-sort.webp) [Spine Sort](spine-sort/) | Sort colorful fictional book spines by height or alphabetical title; change the display direction. | @brajesh31-dev/rezero-spine-sort@0.1.0 candidate |
-| Library | ![Existing Borrowing Due illustration](borrowing-due/assets/borrowing-due.webp) [Borrowing Due](borrowing-due/) | Calculate a fictional due date from the borrowing date and loan duration in days. | @brajesh31-dev/rezero-borrowing-due@0.1.0 candidate |
-| Library | ![Existing Cabinet Allocation illustration](cabinet-allocation/assets/cabinet-allocation.webp) [Cabinet Allocation](cabinet-allocation/) | Assign one fictional scroll to any empty cabinet slot, reject duplicate storage, and release slots. | @brajesh31-dev/rezero-cabinet-allocation@0.1.0 candidate |
-| Library | ![Existing Bookplate Design illustration](bookplate-design/assets/bookplate-design.webp) [Bookplate Design](bookplate-design/) | Design a fictional decorative bookplate with a live border, emblem and editable label. | @brajesh31-dev/rezero-bookplate-design@0.1.0 candidate |
-| Garden | ![Existing Terrace Planter illustration](terrace-planter/assets/terrace-planter.webp) [Terrace Planter](terrace-planter/) | Place fictional decorative flowers in six terrace planters; update color pattern and clear each position. | @brajesh31-dev/rezero-terrace-planter@0.1.0 candidate |
-| Garden | ![Existing Tea Tray illustration](tea-tray/assets/tea-tray.webp) [Tea Tray](tea-tray/) | Arrange fictional decorative cups on a tray, choose a porcelain motif, and count empty positions. | @brajesh31-dev/rezero-tea-tray@0.1.0 candidate |
-| Garden | ![Existing Bouquet Balance illustration](bouquet-balance/assets/bouquet-balance.webp) [Bouquet Balance](bouquet-balance/) | Adjust a fictional flower arrangement by three flower counts and view live proportions and total. | @brajesh31-dev/rezero-bouquet-balance@0.1.0 candidate |
-| Garden | ![Existing Garden Routes illustration](garden-routes/assets/garden-routes.webp) [Garden Routes](garden-routes/) | Compare preset paths in a four-node toy drawing; geometric sum is labeled fictional paces, not real route or distance. | @brajesh31-dev/rezero-garden-routes@0.1.0 candidate |
-| Garden | ![Existing Pressed Flower illustration](pressed-flower/assets/pressed-flower.webp) [Pressed Flower](pressed-flower/) | Make a decorative pressed-flower page with adjustable petals, leaf placement and color. | @brajesh31-dev/rezero-pressed-flower@0.1.0 candidate |
-| Travel | ![Existing Travel Packing illustration](travel-packing/assets/travel-packing.webp) [Travel Packing](travel-packing/) | Allocate fictional luggage points across sample travel belongings while preserving a maximum capacity. | @brajesh31-dev/rezero-travel-packing@0.1.0 candidate |
-| Travel | ![Existing Itinerary Clock illustration](itinerary-clock/assets/itinerary-clock.webp) [Itinerary Clock](itinerary-clock/) | Calculate a fictional trip arrival from departure, travel duration and selected stop time. | @brajesh31-dev/rezero-itinerary-clock@0.1.0 candidate |
-| Travel | ![Existing Guest Table illustration](guest-table/assets/guest-table.webp) [Guest Table](guest-table/) | Divide fictional guests evenly between tables, with leftover guests assigned one at a time. | @brajesh31-dev/rezero-guest-table@0.1.0 candidate |
-| Travel | ![Existing Place Cards illustration](place-cards/assets/place-cards.webp) [Place Cards](place-cards/) | Generic named place-slot assignment and release with duplicate detection; host supplies neutral fictional options. | @brajesh31-dev/rezero-place-cards@0.1.0 candidate |
-| Travel | ![Existing Ribbon Rosette illustration](ribbon-rosette/assets/ribbon-rosette.webp) [Ribbon Rosette](ribbon-rosette/) | Build a decorative ribbon rosette by varying loops, length and alternating color. | @brajesh31-dev/rezero-ribbon-rosette@0.1.0 candidate |
-| Puzzles | ![Existing Constellation Chart illustration](constellation-chart/assets/constellation-chart.webp) [Constellation Chart](constellation-chart/) | Connect decorative fictional stars without duplicating a connection, and undo the most recent line. | @brajesh31-dev/rezero-constellation-chart@0.1.0 candidate |
-| Puzzles | ![Existing Stained Glass illustration](stained-glass/assets/stained-glass.webp) [Stained Glass](stained-glass/) | Color individual geometric window cells using a palette, mirror each stroke optionally and undo. | @brajesh31-dev/rezero-stained-glass@0.1.0 candidate |
-| Puzzles | ![Existing Pattern Cards illustration](pattern-cards/assets/pattern-cards.webp) [Pattern Cards](pattern-cards/) | Select the missing symbol in a decorative repeating card sequence and get a deterministic result. | @brajesh31-dev/rezero-pattern-cards@0.1.0 candidate |
-| Puzzles | ![Existing Star Calendar illustration](star-calendar/assets/star-calendar.webp) [Star Calendar](star-calendar/) | Toggle decorative stars in a 3×3 calendar cross puzzle; pressing one square flips its orthogonal neighbors. | @brajesh31-dev/rezero-star-calendar@0.1.0 candidate |
-| Puzzles | ![Existing Charm Matching illustration](charm-matching/assets/charm-matching.webp) [Charm Matching](charm-matching/) | Reveal decorative charm cards in pairs, match four symbols and reset or hide unmatched cards. | @brajesh31-dev/rezero-charm-matching@0.1.0 candidate |
+| Archive | ![Existing Archive Diff illustration](archive-diff/assets/archive-diff.webp) [Archive Diff](archive-diff/) | Compare two fictional archive snapshots and display added, removed and shared items. | @brajesh31-dev/rezero-archive-diff@0.1.0 (GitHub verified) |
+| Archive | ![Existing Calendar Compare illustration](calendar-compare/assets/calendar-compare.webp) [Calendar Compare](calendar-compare/) | Compare two fictional travel dates with the exact elapsed days and overlapping month view. | @brajesh31-dev/rezero-calendar-compare@0.1.0 (GitHub verified) |
+| Archive | ![Existing Hour Cards illustration](hour-cards/assets/hour-cards.webp) [Hour Cards](hour-cards/) | Allocate a peaceful fictional day into hour blocks, show overlap and remove bookings. | @brajesh31-dev/rezero-hour-cards@0.1.0 (GitHub verified) |
+| Archive | ![Existing Memory Journal illustration](memory-journal/assets/memory-journal.webp) [Memory Journal](memory-journal/) | Write fictional estate notes, keep them in insertion order and download a local plain text journal. | @brajesh31-dev/rezero-memory-journal@0.1.0 (GitHub verified) |
+| Library | ![Existing Library Catalog illustration](library-catalog/assets/library-catalog.webp) [Library Catalog](library-catalog/) | Filter fictional estate library titles by genre and publication era, and see the exact match count. | @brajesh31-dev/rezero-library-catalog@0.1.0 (GitHub verified) |
+| Library | ![Existing Spine Sort illustration](spine-sort/assets/spine-sort.webp) [Spine Sort](spine-sort/) | Sort colorful fictional book spines by height or alphabetical title; change the display direction. | @brajesh31-dev/rezero-spine-sort@0.1.0 (GitHub verified) |
+| Library | ![Existing Borrowing Due illustration](borrowing-due/assets/borrowing-due.webp) [Borrowing Due](borrowing-due/) | Calculate a fictional due date from the borrowing date and loan duration in days. | @brajesh31-dev/rezero-borrowing-due@0.1.0 (GitHub verified) |
+| Library | ![Existing Cabinet Allocation illustration](cabinet-allocation/assets/cabinet-allocation.webp) [Cabinet Allocation](cabinet-allocation/) | Assign one fictional scroll to any empty cabinet slot, reject duplicate storage, and release slots. | @brajesh31-dev/rezero-cabinet-allocation@0.1.0 (GitHub verified) |
+| Library | ![Existing Bookplate Design illustration](bookplate-design/assets/bookplate-design.webp) [Bookplate Design](bookplate-design/) | Design a fictional decorative bookplate with a live border, emblem and editable label. | @brajesh31-dev/rezero-bookplate-design@0.1.0 (GitHub verified) |
+| Garden | ![Existing Terrace Planter illustration](terrace-planter/assets/terrace-planter.webp) [Terrace Planter](terrace-planter/) | Place fictional decorative flowers in six terrace planters; update color pattern and clear each position. | @brajesh31-dev/rezero-terrace-planter@0.1.0 (GitHub verified) |
+| Garden | ![Existing Tea Tray illustration](tea-tray/assets/tea-tray.webp) [Tea Tray](tea-tray/) | Arrange fictional decorative cups on a tray, choose a porcelain motif, and count empty positions. | @brajesh31-dev/rezero-tea-tray@0.1.0 (GitHub verified) |
+| Garden | ![Existing Bouquet Balance illustration](bouquet-balance/assets/bouquet-balance.webp) [Bouquet Balance](bouquet-balance/) | Adjust a fictional flower arrangement by three flower counts and view live proportions and total. | @brajesh31-dev/rezero-bouquet-balance@0.1.0 (GitHub verified) |
+| Garden | ![Existing Garden Routes illustration](garden-routes/assets/garden-routes.webp) [Garden Routes](garden-routes/) | Compare preset paths in a four-node toy drawing; geometric sum is labeled fictional paces, not real route or distance. | @brajesh31-dev/rezero-garden-routes@0.1.0 (GitHub verified) |
+| Garden | ![Existing Pressed Flower illustration](pressed-flower/assets/pressed-flower.webp) [Pressed Flower](pressed-flower/) | Make a decorative pressed-flower page with adjustable petals, leaf placement and color. | @brajesh31-dev/rezero-pressed-flower@0.1.0 (GitHub verified) |
+| Travel | ![Existing Travel Packing illustration](travel-packing/assets/travel-packing.webp) [Travel Packing](travel-packing/) | Allocate fictional luggage points across sample travel belongings while preserving a maximum capacity. | @brajesh31-dev/rezero-travel-packing@0.1.0 (GitHub verified) |
+| Travel | ![Existing Itinerary Clock illustration](itinerary-clock/assets/itinerary-clock.webp) [Itinerary Clock](itinerary-clock/) | Calculate a fictional trip arrival from departure, travel duration and selected stop time. | @brajesh31-dev/rezero-itinerary-clock@0.1.0 (GitHub verified) |
+| Travel | ![Existing Guest Table illustration](guest-table/assets/guest-table.webp) [Guest Table](guest-table/) | Divide fictional guests evenly between tables, with leftover guests assigned one at a time. | @brajesh31-dev/rezero-guest-table@0.1.0 (GitHub verified) |
+| Travel | ![Existing Place Cards illustration](place-cards/assets/place-cards.webp) [Place Cards](place-cards/) | Generic named place-slot assignment and release with duplicate detection; host supplies neutral fictional options. | @brajesh31-dev/rezero-place-cards@0.1.0 (GitHub verified) |
+| Travel | ![Existing Ribbon Rosette illustration](ribbon-rosette/assets/ribbon-rosette.webp) [Ribbon Rosette](ribbon-rosette/) | Build a decorative ribbon rosette by varying loops, length and alternating color. | @brajesh31-dev/rezero-ribbon-rosette@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Constellation Chart illustration](constellation-chart/assets/constellation-chart.webp) [Constellation Chart](constellation-chart/) | Connect decorative fictional stars without duplicating a connection, and undo the most recent line. | @brajesh31-dev/rezero-constellation-chart@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Stained Glass illustration](stained-glass/assets/stained-glass.webp) [Stained Glass](stained-glass/) | Color individual geometric window cells using a palette, mirror each stroke optionally and undo. | @brajesh31-dev/rezero-stained-glass@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Pattern Cards illustration](pattern-cards/assets/pattern-cards.webp) [Pattern Cards](pattern-cards/) | Select the missing symbol in a decorative repeating card sequence and get a deterministic result. | @brajesh31-dev/rezero-pattern-cards@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Star Calendar illustration](star-calendar/assets/star-calendar.webp) [Star Calendar](star-calendar/) | Toggle decorative stars in a 3×3 calendar cross puzzle; pressing one square flips its orthogonal neighbors. | @brajesh31-dev/rezero-star-calendar@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Charm Matching illustration](charm-matching/assets/charm-matching.webp) [Charm Matching](charm-matching/) | Reveal decorative charm cards in pairs, match four symbols and reset or hide unmatched cards. | @brajesh31-dev/rezero-charm-matching@0.1.0 (GitHub verified) |
 
 ## Worked chapter recipes
 
@@ -141,15 +141,15 @@ These are the actual package names and local packaging commands from the 25 curr
 | [Star Calendar](star-calendar/index.html) | `@brajesh31-dev/rezero-star-calendar@0.1.0` | `npm pack ./star-calendar --offline --ignore-scripts` |
 | [Charm Matching](charm-matching/index.html) | `@brajesh31-dev/rezero-charm-matching@0.1.0` | `npm pack ./charm-matching --offline --ignore-scripts` |
 
-The umbrella manifest is `@brajesh31-dev/rezero-fan-ui@0.1.0`; run `npm pack . --offline --ignore-scripts` for its illustrated local archive. Use `bash tools/verify-pack.sh` to validate clean offline installs from temporary directories, including the package manifest, each component's HTML/CSS/JS and original artwork. The historical passing CI run verified these local packages, not registry uploads. Future code-only packages must be staged separately and verified to omit fan artwork before publication; this document does not assert such a publication exists.
+The umbrella manifest is `@brajesh31-dev/rezero-fan-ui@0.1.0`; run `npm pack . --offline --ignore-scripts` for its illustrated local archive. Use `bash tools/verify-pack.sh` to validate clean offline installs from temporary directories, including the package manifest, each component's HTML/CSS/JS and original artwork. The historical passing CI run verified these local packages, not registry uploads. The separate verified code-only GitHub edition omits artwork; original illustrated local archives remain private manifests.
 
-## Proposed strict code-only edition
+## Verified strict code-only edition
 
-Exact audited baseline 8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f. Original illustrated local pack commands above retain full source and are not registry distribution. Original 26 manifests retain identities/versions with private guard planned. No public release or registry visibility confirmed at baseline.
+Exact audited baseline 8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f. Original illustrated local pack commands above retain full source and are not registry distribution. Original 26 manifests retain identities/versions with private guard enabled. No public release or registry visibility confirmed at baseline.
 
-New proposed v0.1.0: 24 generic original JS/CSS pairs plus umbrella @brajesh31-dev/rezero-fan-ui, approved code-focused docs/license/metadata. Retrospective Journal held source/gallery-only because original CSS embeds fixed WebP and JS contains named franchise data. Place Cards generic runtime reads host-owned values; named HTML options excluded from new candidate. Three forms (GitHub organization, personal npm, organization npm) =25 identities each, 75 offline archive variants conditional upon actual build/verification. Public npm staging deferred.
+Verified GitHub v0.1.0: 24 generic original JS/CSS pairs plus umbrella @brajesh31-dev/rezero-fan-ui, approved code-focused docs/license/metadata. Retrospective Journal held source/gallery-only because original CSS embeds fixed WebP and JS contains named franchise data. Place Cards generic runtime reads host-owned values; named HTML options excluded from verified code-only archives. Three forms (GitHub organization, personal npm, organization npm) =25 identities each, 75 offline-verified archive variants. Public npm staging deferred.
 
-Exclude all HTML, original/neutral replacement artwork, examples, named source values, new source-side declarations/media/audio/dependencies/tools. No new package or release availability is asserted. For actual reviewed local archive, use isolated clean consumer:
+Exclude all HTML, original/neutral replacement artwork, examples, named source values, new source-side declarations/media/audio/dependencies/tools. All 25 public GitHub versions and named prereleases are separately verified. For actual reviewed local archive, use isolated clean consumer:
 
     npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
@@ -169,7 +169,7 @@ flowchart TD
   D --> E[Local fictional model]
   E --> F[Text, CSS and decorative SVG]
   E --> G[Snapshot history where applicable]
-  H[Strict candidate archive] --> I[Actual installed JS and CSS]
+  H[Strict original-code archive] --> I[Actual installed JS and CSS]
   I --> J[Compatible independent host markup]
   J --> K[Native state and exact response bytes]
 ```
@@ -213,6 +213,16 @@ One genuine path per commit, preserve original design and functioning controls, 
 | Guide | Purpose |
 |---|---|
 | [Architecture](docs/ARCHITECTURE.md), [Installation](docs/INSTALLATION.md) | Isolated native source/consumer |
-| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict candidate rights and verified gates |
+| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict original-code rights and verified gates |
 | [Testing](docs/TESTING.md), [Accessibility](docs/ACCESSIBILITY.md) | Native behavior, journal history and evidence |
 | [Privacy](PRIVACY.md), [Notice](NOTICE.md), [Changelog](CHANGELOG.md) | Synthetic data, rights, historical status |
+
+## Verified distribution
+
+The [release inventory](docs/STAGING-INVENTORY.md) records 25 public GitHub package versions and named prereleases (24 controls plus umbrella) with 75 matching release attachments; 50 npm scope-specific archives are prepared offline, not submitted.
+
+    npm install @brajesh31-dev/rezero-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+### Public versioned downloads
+
+[Umbrella v0.1.0 archive](https://github.com/brajesh31-dev/rezero-fan-ui/releases/download/v0.1.0/brajesh31-dev-rezero-fan-ui-0.1.0.tgz) · [Tea Tray v0.1.0 archive](https://github.com/brajesh31-dev/rezero-fan-ui/releases/download/tea-tray-v0.1.0/brajesh31-dev-rezero-tea-tray-0.1.0.tgz). Both downloaded without authentication, matched their recorded SHA-256, and installed independently in clean offline consumers with scripts disabled. GitHub Packages may require registry authentication; use versioned release links rather than Latest for previews.
