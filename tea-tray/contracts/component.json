@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "tea-tray",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "tea-tray.js",
+    "style": "tea-tray.css",
+    "art": "assets/tea-tray.webp",
+    "sha256": {
+      "index.html": "fe1caec39c46126999d0d0ff39a45961023da23f426a364a8364ebabbe410cdb",
+      "tea-tray.js": "ba251f46e3c94ed923addd94824bc6c5b9dfc703d00d7bb1a354109a2f389d08",
+      "tea-tray.css": "faafaaf4f7689efdb62d6208b98042557c74aca5d22e86a9fbf7c1aa077039ad",
+      "assets/tea-tray.webp": "766ed078ee6ab3071b69850ef349821c530ead1da8e071993d5d7607844836a4"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-tea-tray",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#pattern",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "pattern"
+      }
+    },
+    {
+      "selector": "#tray",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tray",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tray",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tray",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Eight decorative cup slots empty. Click empty sets selected porcelain, occupied clears rather than replace; change type clear then fill. Duplicate patterns valid, Reset clears all. Summary number empty, not occupied. No real beverage preparation, serving, purchase or order."
+}
