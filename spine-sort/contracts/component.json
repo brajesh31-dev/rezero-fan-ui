@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "component": "spine-sort",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "spine-sort.js",
+    "style": "spine-sort.css",
+    "art": "assets/spine-sort.webp",
+    "sha256": {
+      "index.html": "b73b73d950588c705d891aa288606b457e47fe2007f8587ad964cca3a869da4a",
+      "spine-sort.js": "35a0096a54d99cf1a5a3c0cd6bfeaeecd9c6730a0719936c7a872aef8f6ca39d",
+      "spine-sort.css": "bd53a31fad9c48c9889cfa112b2b972c218541d4d2ebed0986ef2b196252056c",
+      "assets/spine-sort.webp": "3c55fd2cab73fa47d3293c0385d17da724f59d75862b7de12b01da1d483908d0"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-spine-sort",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#sort",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "sort"
+      }
+    },
+    {
+      "selector": "#reverse",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "type": "checkbox",
+        "id": "reverse"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#shelf",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "shelf",
+        "class": "shelf"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed decorative titles and mock heights. Sort title locale or ascending height; Reverse flips current sorted result independently. Both input/change behavior direct; original data unchanged. No actual books, inventory or measurement guidance."
+}
