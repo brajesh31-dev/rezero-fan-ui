@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "component": "memory-journal",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "memory-journal.js",
+    "style": "memory-journal.css",
+    "art": "assets/memory-journal.webp",
+    "sha256": {
+      "index.html": "f7e5ed50a668a9c56897cfa36564d9d2c9f51fcc41b80ce49def02b211f93ce7",
+      "memory-journal.js": "a8c0a241b4ff7c01fb3a96f6e59a7e7ffad037194be2b0fa8c10a633d6667fe1",
+      "memory-journal.css": "dcaad8e35803caeab6ab3b0e4bd9711b9c7aa1560920ca238a4969e6899cdca0",
+      "assets/memory-journal.webp": "c1ceaf3120e2bfb0a7d69a9710272327f35bf6e587ceab39766c18f4374ce5ea"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-memory-journal",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#title",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "title",
+        "maxlength": "45"
+      }
+    },
+    {
+      "selector": "#body",
+      "domType": "HTMLTextAreaElement",
+      "markupAttributes": {
+        "id": "body",
+        "maxlength": "200"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    },
+    {
+      "selector": "#notes",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "notes",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#notes",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "notes",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add trims title/body, both required, duplicates allowed, fields retained; Remove splices selected index, numbering recalculates. Export enabled nonempty, actual handler writes current titles and bodies as local estate-journal.txt; fixture never downloads. No personal memories, medical or real records."
+}
