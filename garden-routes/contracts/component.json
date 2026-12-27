@@ -1,0 +1,62 @@
+{
+  "component": "garden-routes",
+  "baseline": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "package": "@brajesh31-dev/rezero-garden-routes",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "route": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "direct",
+          "label": "Direct terrace"
+        },
+        {
+          "value": "fountain",
+          "label": "Via fountain"
+        },
+        {
+          "value": "orchard",
+          "label": "Via orchard"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "paths": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "places": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "distance": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "route": "change: choose fixed decorative sequence"
+  },
+  "runtime": "garden-routes.js",
+  "illustration": "assets/garden-routes.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
