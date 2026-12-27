@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "component": "travel-packing",
+  "scenario": "Source-specific Travel Packing native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/12 PACKED"
+    },
+    {
+      "kind": "count",
+      "selector": "#pack .card",
+      "expected": 0
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/12 PACKED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6/12 PACKED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9/12 PACKED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12/12 PACKED"
+        },
+        {
+          "kind": "count",
+          "selector": "#pack .card",
+          "expected": 4
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12/12 PACKED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Fictional capacity exceeded"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pack .card:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9/12 PACKED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Fictional capacity exceeded"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/12 PACKED"
+        }
+      ]
+    }
+  ]
+}
