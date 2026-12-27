@@ -1,0 +1,67 @@
+{
+  "component": "itinerary-clock",
+  "baseline": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "package": "@brajesh31-dev/rezero-itinerary-clock",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "departure": {
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "09:00"
+      }
+    },
+    "travel": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "15",
+        "max": "240",
+        "value": "90"
+      }
+    },
+    "stop": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "90",
+        "value": "30"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "arrival": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "duration": {
+      "tag": "p",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "departure": "input: fictional departure field",
+    "travel": "input: toy duration minutes",
+    "stop": "input: additional toy minutes"
+  },
+  "runtime": "itinerary-clock.js",
+  "illustration": "assets/itinerary-clock.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
