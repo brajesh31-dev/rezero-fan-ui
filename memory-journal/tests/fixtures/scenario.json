@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "memory-journal",
+  "sourceSha256": "a8c0a241b4ff7c01fb3a96f6e59a7e7ffad037194be2b0fa8c10a633d6667fe1",
+  "scenario": "Add trims title/body, both required, duplicates allowed, fields retained; Remove splices selected index, numbering recalculates. Export enabled nonempty, actual handler writes current titles and bodies as local estate-journal.txt; fixture never downloads. No personal memories, medical or real records.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 NOTES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Sample note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": "Invented paper note."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Remove Sample note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 NOTES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
