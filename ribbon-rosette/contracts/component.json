@@ -1,0 +1,64 @@
+{
+  "component": "ribbon-rosette",
+  "baseline": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "package": "@brajesh31-dev/rezero-ribbon-rosette",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "loops": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "3",
+        "max": "16",
+        "value": "8"
+      }
+    },
+    "length": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "25",
+        "max": "95",
+        "value": "60"
+      }
+    },
+    "alternate": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox",
+        "checked": null
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "rosette": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 260 260",
+        "aria-label": "Decorative ribbon pattern"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "loops": "input: decorative loop count",
+    "length": "input: abstract size",
+    "alternate": "input: alternate palette"
+  },
+  "runtime": "ribbon-rosette.js",
+  "illustration": "assets/ribbon-rosette.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
