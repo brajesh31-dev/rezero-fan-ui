@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "calendar-compare",
+  "sourceSha256": "80a4174339cf3115b8fff659b8f23969ec732dfad6d15740451c2ca0a7cc29f9",
+  "scenario": "Native selected dates parsed UTC midnight; absolute day difference and earlier/apart, week quotient/remainder. Renders only distinct endpoint months in input order, not intervening months; same date selected marker both. Invalid blank clears days/weeks/month cards, no stale calendar. Fictional arithmetic, not actual scheduling/timezone.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#days",
+      "expected": "10 days apart"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": "2026-12-23"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#days",
+          "expected": "0 days apart"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": "2026-12-22"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#days",
+          "expected": "1 days earlier"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#days",
+          "expected": "Choose dates"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
