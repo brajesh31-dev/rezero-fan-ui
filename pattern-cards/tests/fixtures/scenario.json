@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "component": "pattern-cards",
+  "scenario": "Source-specific Pattern Cards native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "PATTERN 1"
+    },
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "Choose symbol"
+    },
+    {
+      "kind": "count",
+      "selector": "#choices button",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#choices button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Try again"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#choices button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Correct"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "PATTERN 2"
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Choose symbol"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "PATTERN 3"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "PATTERN 1"
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Choose symbol"
+        }
+      ]
+    }
+  ]
+}
