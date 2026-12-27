@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/rezero-pattern-cards",
   "version": "0.1.0",
+  "private": true,
   "description": "Select the missing symbol in a decorative repeating card sequence and get a deterministic result.",
   "license": "MIT",
   "files": [
