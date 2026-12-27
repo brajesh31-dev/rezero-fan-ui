@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "component": "bookplate-design",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "bookplate-design.js",
+    "style": "bookplate-design.css",
+    "art": "assets/bookplate-design.webp",
+    "sha256": {
+      "index.html": "3dedb1792761ef6a7a0b106518d2fff478628fde6725d70049a8a2b2717332e5",
+      "bookplate-design.js": "d8cd1e8cfc821efd2cee7039c13491c785e63cb66e5a189fcaaea5bbeb441e03",
+      "bookplate-design.css": "f4ed9cf554ca750c76655530417ee2c21a6a2f4dea717794436376c4bc5bb306",
+      "assets/bookplate-design.webp": "2d6ca13f7fb9ed91411974f48fba067ea35bc2891409b7adf0feef62acde8eef"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-bookplate-design",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#title",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "title",
+        "maxlength": "45"
+      }
+    },
+    {
+      "selector": "#symbol",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "symbol"
+      }
+    },
+    {
+      "selector": "#frame",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "frame"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#label",
+      "domType": "HTMLElement",
+      "markupAttributes": {
+        "id": "label"
+      }
+    },
+    {
+      "selector": "#emblem",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "emblem"
+      }
+    },
+    {
+      "selector": "#plate",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "plate"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native title mirrored literal text, symbol select sets emblem text, frame select inline borderStyle only. No automatic validation, empty allowed. Decorative bookplate, not credential/seal or actual official mark; no export."
+}
