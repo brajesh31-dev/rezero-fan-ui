@@ -1,0 +1,45 @@
+{
+  "component": "star-calendar",
+  "baseline": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "package": "@brajesh31-dev/rezero-star-calendar",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "calendar": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "undo": "click: restore prior binary array",
+    "reset": "click: restore fixed cross/history"
+  },
+  "runtime": "star-calendar.js",
+  "illustration": "assets/star-calendar.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
