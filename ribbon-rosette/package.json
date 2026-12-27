@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/rezero-ribbon-rosette",
   "version": "0.1.0",
+  "private": true,
   "description": "Build a decorative ribbon rosette by varying loops, length and alternating color.",
   "license": "MIT",
   "files": [
