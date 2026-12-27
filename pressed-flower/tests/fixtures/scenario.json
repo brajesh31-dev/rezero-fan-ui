@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "component": "pressed-flower",
+  "scenario": "Source-specific Pressed Flower native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 PETALS"
+    },
+    {
+      "kind": "count",
+      "selector": "#flower-art .petal",
+      "expected": 6
+    },
+    {
+      "kind": "count",
+      "selector": "#flower-art .leaf",
+      "expected": 2
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#leaves"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#flower-art .leaf",
+          "expected": 0
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 PETALS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#petals",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PETALS"
+        },
+        {
+          "kind": "count",
+          "selector": "#flower-art .petal",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "#d19cae"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#flower-art .petal:first-of-type",
+          "name": "fill",
+          "expected": "#d19cae"
+        }
+      ]
+    }
+  ]
+}
