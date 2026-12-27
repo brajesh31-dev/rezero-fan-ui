@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/rezero-retrospective-journal",
   "version": "0.1.0",
+  "private": true,
   "description": "Reorder illustrated peaceful schedule cards, save named snapshots, restore earlier branches and undo the last change without deleting saved history.",
   "license": "MIT",
   "files": [
