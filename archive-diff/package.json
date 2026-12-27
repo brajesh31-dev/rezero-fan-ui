@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/rezero-archive-diff",
   "version": "0.1.0",
+  "private": true,
   "description": "Compare two fictional archive snapshots and display added, removed and shared items.",
   "license": "MIT",
   "files": [
