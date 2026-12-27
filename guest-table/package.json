@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/rezero-guest-table",
   "version": "0.1.0",
+  "private": true,
   "description": "Divide fictional guests evenly between tables, with leftover guests assigned one at a time.",
   "license": "MIT",
   "files": [
