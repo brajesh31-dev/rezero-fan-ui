@@ -1,0 +1,52 @@
+{
+  "component": "pattern-cards",
+  "baseline": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "package": "@brajesh31-dev/rezero-pattern-cards",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "next": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "pattern": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "result": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "choices": {
+      "tag": "div",
+      "attributes": {
+        "class": "actions"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "next": "click: cycle fixed pattern index"
+  },
+  "runtime": "pattern-cards.js",
+  "illustration": "assets/pattern-cards.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
