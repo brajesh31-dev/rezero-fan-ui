@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "component": "place-cards",
+  "scenario": "Source-specific Place Cards native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/5 ASSIGNED"
+    },
+    {
+      "kind": "count",
+      "selector": "#places button",
+      "expected": 5
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#places button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/5 ASSIGNED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#places button:first-child",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#places button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/5 ASSIGNED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Guest already assigned"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#places button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/5 ASSIGNED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#places button:first-child",
+          "name": "aria-label",
+          "expected": "Place 1: Empty"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#places button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/5 ASSIGNED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#places button:nth-child(2)",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/5 ASSIGNED"
+        }
+      ]
+    }
+  ]
+}
