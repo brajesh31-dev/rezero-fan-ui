@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "bookplate-design",
+  "sourceSha256": "d8cd1e8cfc821efd2cee7039c13491c785e63cb66e5a189fcaaea5bbeb441e03",
+  "scenario": "Native title mirrored literal text, symbol select sets emblem text, frame select inline borderStyle only. No automatic validation, empty allowed. Decorative bookplate, not credential/seal or actual official mark; no export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#label",
+      "expected": "Estate Archive"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Sample archive"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#label",
+          "expected": "Sample archive"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#symbol",
+        "value": "❀"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#emblem",
+          "expected": "❀"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#frame",
+        "value": "dashed"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#label",
+          "expected": "Sample archive"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#label",
+          "expected": ""
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
