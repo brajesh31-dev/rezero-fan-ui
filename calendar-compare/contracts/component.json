@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "component": "calendar-compare",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "calendar-compare.js",
+    "style": "calendar-compare.css",
+    "art": "assets/calendar-compare.webp",
+    "sha256": {
+      "index.html": "d03412c8d6cd0f067418bf62b4ba69e16a2151ab63520db1d4650e7f34184a1f",
+      "calendar-compare.js": "80a4174339cf3115b8fff659b8f23969ec732dfad6d15740451c2ca0a7cc29f9",
+      "calendar-compare.css": "be405a8ce69086a118943ff1843a140109a08e152a43d8e79584b9f46ef84f04",
+      "assets/calendar-compare.webp": "7649294c4643df5c283cee21b1f55e7b92d7f7e41c3140c797ac30173a046971"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-calendar-compare",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#start",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "start",
+        "type": "date"
+      }
+    },
+    {
+      "selector": "#end",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "end",
+        "type": "date"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#days",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "days",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#weeks",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "weeks"
+      }
+    },
+    {
+      "selector": "#months",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "months",
+        "class": "months",
+        "aria-label": "Date comparison calendars"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native selected dates parsed UTC midnight; absolute day difference and earlier/apart, week quotient/remainder. Renders only distinct endpoint months in input order, not intervening months; same date selected marker both. Invalid blank clears days/weeks/month cards, no stale calendar. Fictional arithmetic, not actual scheduling/timezone."
+}
