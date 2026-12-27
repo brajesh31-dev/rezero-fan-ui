@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "library-catalog",
+  "sourceSha256": "3536c3c9a10553f13f59fdc42281f705f3f18ad4f7d8b86d1185e89f671b6137",
+  "scenario": "Five fixed invented title/genre/era tuples. Query lowercase untrimmed matches title only; genre and era combine AND. All clears selected dimension only, query stays. Zero result valid, order original. No external book lookup, real loan or travel.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 TITLES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#genre",
+        "value": "Stars"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 TITLES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#era",
+        "value": "Ancient"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 TITLES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "maps"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 TITLES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#era",
+        "value": "All"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 TITLES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
