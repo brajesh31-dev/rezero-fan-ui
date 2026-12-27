@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "component": "archive-diff",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "archive-diff.js",
+    "style": "archive-diff.css",
+    "art": "assets/archive-diff.webp",
+    "sha256": {
+      "index.html": "1eaf2259613a9f9de31207e9bc2be7ac33d2efe31213d6af7a52e664a74db08b",
+      "archive-diff.js": "d4b7d0e8affb296dec00580e470c277d7bc88fec7ca675bd2c96fce8784b3e53",
+      "archive-diff.css": "f5e8859700bb4bd626c7413cb5067c170163a15f465e7e43fa1d828130a726c2",
+      "assets/archive-diff.webp": "68453da68b40b770d309497ff39c677a06d10edf0e9912aedd0abc7652b4ab06"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-archive-diff",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#old",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "old"
+      }
+    },
+    {
+      "selector": "#new",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "new"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#diff",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "diff",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Two native version selectors compare three fixed invented lists: added in later but absent earlier, removed vice versa, shared intersection in earlier order. Changes is sum added+removed, not count shared. Same version yields zero changes. No actual archive revisions, official records or travel."
+}
