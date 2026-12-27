@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "terrace-planter",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "terrace-planter.js",
+    "style": "terrace-planter.css",
+    "art": "assets/terrace-planter.webp",
+    "sha256": {
+      "index.html": "78bf9009a1fda10233c84c718615ed79ebbe432b0594d9383f1c32ce220a4b6d",
+      "terrace-planter.js": "4c7507317de3559e656241369d3147eb3072ba2edf45d2e87e57cb35690363f9",
+      "terrace-planter.css": "d578cc9882d47b821e2668c2a044aef015949db52ad88843ee3f3e867a233d41",
+      "assets/terrace-planter.webp": "19e2f5c2417cff2cabd8d3c2c982176e84902f3e634c5cc724d9fc9106b58690"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-terrace-planter",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#flower",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "flower"
+      }
+    },
+    {
+      "selector": "#planters",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "planters",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#planters",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "planters",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Six decorative slots. Click empty writes chosen invented flower; occupied clears irrespective of current selection. To change flower clear then fill. Duplicate colors allowed, reset empties all. No real horticulture, plant identification, physical advice or actual terrace."
+}
