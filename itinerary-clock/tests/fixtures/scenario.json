@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "component": "itinerary-clock",
+  "scenario": "Source-specific Itinerary Clock native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#arrival",
+      "expected": "11:00"
+    },
+    {
+      "kind": "text",
+      "selector": "#duration",
+      "expected": "120 total minutes"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#departure",
+        "value": "23:30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#arrival",
+          "expected": "01:30 next day"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#travel",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#arrival",
+          "expected": "00:30 next day"
+        },
+        {
+          "kind": "text",
+          "selector": "#duration",
+          "expected": "60 total minutes"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#departure",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#arrival",
+          "expected": "Choose departure"
+        },
+        {
+          "kind": "text",
+          "selector": "#duration",
+          "expected": "60 total minutes"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#departure",
+        "value": "09:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#arrival",
+          "expected": "10:00"
+        },
+        {
+          "kind": "text",
+          "selector": "#duration",
+          "expected": "60 total minutes"
+        }
+      ]
+    }
+  ]
+}
