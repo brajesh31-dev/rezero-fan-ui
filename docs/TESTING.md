@@ -1,0 +1,17 @@
+# Source, journal invariant and strict verification
+
+Existing historical source run 51341406566 passed source browser/gallery, clean illustrated archive install and Pages at that baseline; CodeQL Setup run 51499882737 successful, not current alert count. Source runner defines 25 native scenarios at 930,390,320 CSS px (75 cases), plus three gallery width cases; image decode, initial horizontal overflow, native state/errors and reduced motion. Existing Memory Journal download case is source test definition, no actual export performed in governance audit.
+
+Separately authorized safe source test subset:
+
+    TEST_ONLY=archive-diff,calendar-compare,stained-glass node tools/test-components.cjs
+
+Existing [gallery test](../tools/test-gallery.cjs): 25 cards, Archive category five, search Archive Diff one, iframe Evening four changes, no-result and restore, Journal native move/save and actual iframe height. [SEO verifier](../tools/verify-seo.cjs) checks existing routes and metadata, not new live observation.
+
+## Preserve full journal invariant
+
+[History invariant runner](../tools/test-journal-history-invariants.cjs) checks exact working order, hour and move-disabled boundaries, active version and selected branch, append-only saved names/parent, Undo availability, literal snapshot label rendering with no image/script nodes, blank label no-op, keyboard focus at boundary, independent companion document, sibling restore/history. Do not remove or weaken; Journal remains source-only in new strict installed verification.
+
+## Actual strict evidence
+
+Use [worked recipes](../README.md#worked-chapter-recipes). 24 original generic JS/CSS and umbrella,75 conditional variants across three forms. Source local illustrated archive verification not strict proof. Check exact allowed entries, identity/version/export paths/digest and original bytes; isolated offline installed tarballs without scripts. Actual installed browser must load checked response paths/bytes and native model results in individual/umbrella; host authorized fixture outside package, no source runtime fallback. Retrospective Journal held. No source HTML/art/neutral replacement/examples/new declarations/media. Use neutral host-owned names for Place Cards. Source, strict archive, installed browser, Pages, security/advisory and actual registry/release separately verified. Public npm staging deferred. [Accessibility](ACCESSIBILITY.md), [Release](RELEASE.md).
