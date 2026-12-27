@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "component": "borrowing-due",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "borrowing-due.js",
+    "style": "borrowing-due.css",
+    "art": "assets/borrowing-due.webp",
+    "sha256": {
+      "index.html": "f27ea7ff07bc8669b93da89d23d57d2b8f45066214e9d13715f0445c5a536245",
+      "borrowing-due.js": "bb03f2f28235c1370a68dabd83fb22cff439454725865868aaed924a8e2e9046",
+      "borrowing-due.css": "5019b9bb0264c78947cafea9f25a1966cf38e948a8cb8b98057c6d4afc0c0caa",
+      "assets/borrowing-due.webp": "5ac1da5ddb0d3894f8e6210d425694eebcebba310eb801857614dcd36ad1381c"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-borrowing-due",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#date",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "type": "date",
+        "id": "date"
+      }
+    },
+    {
+      "selector": "#duration",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "type": "range",
+        "id": "duration",
+        "min": "1",
+        "max": "30"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#due",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "due",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#span",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "span"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native date parsed UTC midnight and range duration added in fixed days. Blank date sets Choose date before updating span, previous span can stay stale. Valid date restores due and span. Fictional date arithmetic, no actual borrowing, reminder, calendar or personal record."
+}
