@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "component": "retrospective-journal",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "retrospective-journal.js",
+    "style": "retrospective-journal.css",
+    "art": "assets/retrospective-journal.webp",
+    "sha256": {
+      "index.html": "52600156370dd99d3ea8fb3ff6d4a4fb44c9b7b22e228ccd19f69d11edfae4de",
+      "retrospective-journal.js": "9feade5bfdcd6f7de0449a7e598bc3c546f5f8fdb648c219a862fdcb44908a4c",
+      "retrospective-journal.css": "69598b0f3250424930ac455f0e8ce27cf59e7a4f20f868eb666fc79e241d1b77",
+      "assets/retrospective-journal.webp": "b94f17676309e3966fab55bd3e23cc11152a915d27eba3a2d16d9a59f50e85a9"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-retrospective-journal",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#schedule",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "schedule",
+        "class": "schedule"
+      }
+    },
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    },
+    {
+      "selector": "#branch",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "branch"
+      }
+    },
+    {
+      "selector": "#restore",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "restore"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#schedule",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "schedule",
+        "class": "schedule"
+      }
+    },
+    {
+      "selector": "#history",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "history",
+        "class": "history"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four immutable task IDs in local order. Move adjacent swaps, saves current order/active version in undo history, disables boundaries. Save trimmed nonempty synthetic snapshot creates monotonically numbered version with parent active and copied order; Restore copies selected version, records previous state. Undo restores order/active only, never removes saved branches. Branch select tracks active on draw; choosing alone does not restore. Existing invariant tests unchanged. Named runtime and CSS portrait WebP held source-only. No real people, scheduling or records."
+}
