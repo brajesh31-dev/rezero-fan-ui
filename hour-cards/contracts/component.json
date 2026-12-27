@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "component": "hour-cards",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "hour-cards.js",
+    "style": "hour-cards.css",
+    "art": "assets/hour-cards.webp",
+    "sha256": {
+      "index.html": "04618353f24ec75e8d6bb0a42f491025b66e918f7a8b8cad73073422b9f31a74",
+      "hour-cards.js": "cab4cf4d9d4d117a834d798d6ef8ca45b79e24e1b84ca9329a1c0c2a1b1ee967",
+      "hour-cards.css": "db3bd2f97518f6c964dbf3888d0ed5c359ed075457c08f67e07bf5eb6f398b55",
+      "assets/hour-cards.webp": "69e726e0a65e126250040cc16685058e968283afc3ab0ad7a72887b0c539b1cb"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-hour-cards",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#activity",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "activity",
+        "maxlength": "35"
+      }
+    },
+    {
+      "selector": "#start",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "start"
+      }
+    },
+    {
+      "selector": "#duration",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "duration"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#entries",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "entries",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#hours",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "hours",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#entries",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "entries",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Eight invented hours 9–16, new activity trimmed nonempty and start/duration selected, end<=17; strict overlap rejects intersecting ranges, touching endpoints allowed. Add appends and Remove splices exact row; duplicates allowed if nonoverlap. Invalid status may persist after accepted change. No real booking/scheduling or services."
+}
