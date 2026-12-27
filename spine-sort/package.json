@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/rezero-spine-sort",
   "version": "0.1.0",
+  "private": true,
   "description": "Sort colorful fictional book spines by height or alphabetical title; change the display direction.",
   "license": "MIT",
   "files": [
