@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "spine-sort",
+  "sourceSha256": "35a0096a54d99cf1a5a3c0cd6bfeaeecd9c6730a0719936c7a872aef8f6ca39d",
+  "scenario": "Four fixed decorative titles and mock heights. Sort title locale or ascending height; Reverse flips current sorted result independently. Both input/change behavior direct; original data unchanged. No actual books, inventory or measurement guidance.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "Atlas · Garden · Memoir · Stars"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "height"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Garden · Memoir · Atlas · Stars"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#reverse",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Stars · Atlas · Memoir · Garden"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "title"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Stars · Memoir · Garden · Atlas"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
