@@ -1,0 +1,46 @@
+{
+  "component": "place-cards",
+  "baseline": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "package": "@brajesh31-dev/rezero-place-cards",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "guest": {
+      "tag": "select",
+      "attributes": {},
+      "sourceOptionsPolicy": "Five original source-only presets omitted; independently authorized host supplies unique nonempty neutral values."
+    },
+    "clear": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "places": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "guest": "read current host-owned neutral option on empty place click",
+    "clear": "click: empty all"
+  },
+  "runtime": "place-cards.js",
+  "illustration": "assets/place-cards.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
