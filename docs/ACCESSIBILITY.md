@@ -1,0 +1,7 @@
+# Native accessibility review
+
+Native labels, focus-visible styles, named buttons, select/range and result text are foundations, not certification. Tab through gallery search/categories, Try, independent link and iframe. Test keyboard Enter/Space and native range/select controls; observe focus after rebuilt entries, drawer/planter/cup slots, table/place cards and puzzle cells. Dynamic rebuilds may replace focused nodes.
+
+Retrospective Journal existing dedicated invariant verifies exact boundary disabled states and keyboard focus fallback to enabled opposite action; preserved as source-only. Blank save no-op, active parent and immutable history communicated in text. Literal labels render as text. Archive Diff added/removed/shared written counts, Hour Cards overlap feedback, Calendar Compare highlighted dates accompanied by textual days, unique slot warnings, model points, decorative puzzle status must remain readable independent of art/color. Garden Routes/Constellation Chart not real geography or targeting.
+
+At 930,390,320 CSS px verify before/after dynamic interactions, 200% zoom, long neutral title wrapping, contrast and focus, reduced motion and screen-reader status. No universal accessibility claim. Strict consumer provides own compatible native markup and cleared visuals; separate actual installed behavior checks. Report exact source SHA/archive digest, browser/viewport/motion and assistive tech, synthetic native steps expected vs observed. [Testing](TESTING.md), [Support](../SUPPORT.md).
