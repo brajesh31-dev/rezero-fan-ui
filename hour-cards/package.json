@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/rezero-hour-cards",
   "version": "0.1.0",
+  "private": true,
   "description": "Allocate a peaceful fictional day into hour blocks, show overlap and remove bookings.",
   "license": "MIT",
   "files": [
