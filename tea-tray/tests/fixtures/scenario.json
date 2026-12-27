@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "component": "tea-tray",
+  "sourceSha256": "ba251f46e3c94ed923addd94824bc6c5b9dfc703d00d7bb1a354109a2f389d08",
+  "scenario": "Eight decorative cup slots empty. Click empty sets selected porcelain, occupied clears rather than replace; change type clear then fill. Duplicate patterns valid, Reset clears all. Summary number empty, not occupied. No real beverage preparation, serving, purchase or order.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "8 EMPTY"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cup 1: empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "7 EMPTY"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "Gold"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "7 EMPTY"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cup 1: Silver"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 EMPTY"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cup 1: empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "7 EMPTY"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 EMPTY"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
