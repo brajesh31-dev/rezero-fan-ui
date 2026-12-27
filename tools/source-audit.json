@@ -1,0 +1,1217 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "repo": "brajesh31-dev/rezero-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "fe13b746153f95dbed55098944fd3783fc6d7a2de67838818b7e323e50a2ef47",
+  "umbrellaBaseName": "rezero-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "retrospective-journal",
+      "reasons": [
+        "CSS references excluded fan artwork assets/retrospective-journal.webp; JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "retrospective-journal/retrospective-journal.js": "9feade5bfdcd6f7de0449a7e598bc3c546f5f8fdb648c219a862fdcb44908a4c",
+        "retrospective-journal/retrospective-journal.css": "69598b0f3250424930ac455f0e8ce27cf59e7a4f20f868eb666fc79e241d1b77"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "archive-diff",
+      "baseName": "rezero-archive-diff",
+      "description": "Compare two fictional archive snapshots and display added, removed and shared items.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "diff",
+          "element": "div"
+        },
+        {
+          "id": "old",
+          "element": "select",
+          "options": [
+            {
+              "value": "Morning"
+            },
+            {
+              "value": "Afternoon"
+            },
+            {
+              "value": "Evening"
+            }
+          ]
+        },
+        {
+          "id": "new",
+          "element": "select",
+          "options": [
+            {
+              "value": "Afternoon"
+            },
+            {
+              "value": "Morning"
+            },
+            {
+              "value": "Evening"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "archive-diff/archive-diff.js": "d4b7d0e8affb296dec00580e470c277d7bc88fec7ca675bd2c96fce8784b3e53",
+        "archive-diff/archive-diff.css": "f5e8859700bb4bd626c7413cb5067c170163a15f465e7e43fa1d828130a726c2"
+      }
+    },
+    {
+      "slug": "bookplate-design",
+      "baseName": "rezero-bookplate-design",
+      "description": "Design a fictional decorative bookplate with a live border, emblem and editable label.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "plate",
+          "element": "div"
+        },
+        {
+          "id": "emblem",
+          "element": "span"
+        },
+        {
+          "id": "label",
+          "element": "strong"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Estate Archive",
+          "maxlength": "45"
+        },
+        {
+          "id": "symbol",
+          "element": "select",
+          "options": [
+            {
+              "value": "✦"
+            },
+            {
+              "value": "☾"
+            },
+            {
+              "value": "❀"
+            }
+          ]
+        },
+        {
+          "id": "frame",
+          "element": "select",
+          "options": [
+            {
+              "value": "double"
+            },
+            {
+              "value": "solid"
+            },
+            {
+              "value": "dashed"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "bookplate-design/bookplate-design.js": "d8cd1e8cfc821efd2cee7039c13491c785e63cb66e5a189fcaaea5bbeb441e03",
+        "bookplate-design/bookplate-design.css": "f4ed9cf554ca750c76655530417ee2c21a6a2f4dea717794436376c4bc5bb306"
+      }
+    },
+    {
+      "slug": "borrowing-due",
+      "baseName": "rezero-borrowing-due",
+      "description": "Calculate a fictional due date from the borrowing date and loan duration in days.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "due",
+          "element": "p"
+        },
+        {
+          "id": "span",
+          "element": "p"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-23"
+        },
+        {
+          "id": "duration",
+          "element": "input",
+          "type": "range",
+          "value": "14",
+          "min": "1",
+          "max": "30"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "borrowing-due/borrowing-due.js": "bb03f2f28235c1370a68dabd83fb22cff439454725865868aaed924a8e2e9046",
+        "borrowing-due/borrowing-due.css": "5019b9bb0264c78947cafea9f25a1966cf38e948a8cb8b98057c6d4afc0c0caa"
+      }
+    },
+    {
+      "slug": "bouquet-balance",
+      "baseName": "rezero-bouquet-balance",
+      "description": "Adjust a fictional flower arrangement by three flower counts and view live proportions and total.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bouquet",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "0",
+          "max": "8"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "0",
+          "max": "8"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "0",
+          "max": "8"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "bouquet-balance/bouquet-balance.js": "9ba66c86b60f22a02d85f07e10dc6ddb976431b5b085b5c071d36cb840c140b3",
+        "bouquet-balance/bouquet-balance.css": "0143988cdff71e7d075221b81b0e623f5880552bf9e9513df55a0536c9e5ae05"
+      }
+    },
+    {
+      "slug": "cabinet-allocation",
+      "baseName": "rezero-cabinet-allocation",
+      "description": "Assign one fictional scroll to any empty cabinet slot, reject duplicate storage, and release slots.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cabinet",
+          "element": "div"
+        },
+        {
+          "id": "scroll",
+          "element": "select",
+          "options": [
+            {
+              "value": "Atlas"
+            },
+            {
+              "value": "Journal"
+            },
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "Stars"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cabinet-allocation/cabinet-allocation.js": "ba468b88ae73ecfacbdad7fb0c1e02585456ef44dce3d3d31a7a9ee697ab46a8",
+        "cabinet-allocation/cabinet-allocation.css": "df5785a6af8c94cdec770663fa9ac91b00688fe172c1d2a9f9667e8cf089efa6"
+      }
+    },
+    {
+      "slug": "calendar-compare",
+      "baseName": "rezero-calendar-compare",
+      "description": "Compare two fictional travel dates with the exact elapsed days and overlapping month view.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "days",
+          "element": "p"
+        },
+        {
+          "id": "weeks",
+          "element": "p"
+        },
+        {
+          "id": "months",
+          "element": "div",
+          "aria-label": "Date comparison calendars"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-23"
+        },
+        {
+          "id": "end",
+          "element": "input",
+          "type": "date",
+          "value": "2027-01-02"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "calendar-compare/calendar-compare.js": "80a4174339cf3115b8fff659b8f23969ec732dfad6d15740451c2ca0a7cc29f9",
+        "calendar-compare/calendar-compare.css": "be405a8ce69086a118943ff1843a140109a08e152a43d8e79584b9f46ef84f04"
+      }
+    },
+    {
+      "slug": "charm-matching",
+      "baseName": "rezero-charm-matching",
+      "description": "Reveal decorative charm cards in pairs, match four symbols and reset or hide unmatched cards.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "charms",
+          "element": "div"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "charm-matching/charm-matching.js": "ff17511678ea47ccbbf197056e9195eee165d7b52282372c46542687be75718c",
+        "charm-matching/charm-matching.css": "9b129fc09b309422d8490b3d093a68b7fa3ec886c0da6264b36ed4d3f5b9c63c"
+      }
+    },
+    {
+      "slug": "constellation-chart",
+      "baseName": "rezero-constellation-chart",
+      "description": "Connect decorative fictional stars without duplicating a connection, and undo the most recent line.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sky",
+          "element": "svg",
+          "viewbox": "0 0 280 200",
+          "aria-label": "Decorative constellation"
+        },
+        {
+          "id": "from",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            },
+            {
+              "value": "5"
+            }
+          ]
+        },
+        {
+          "id": "to",
+          "element": "select",
+          "options": [
+            {
+              "value": "2"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            },
+            {
+              "value": "5"
+            }
+          ]
+        },
+        {
+          "id": "connect",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "constellation-chart/constellation-chart.js": "da639f7da46b4917fd53a51a904384b39b590d3bb3d801275ffda738c371f368",
+        "constellation-chart/constellation-chart.css": "194ca76b052197fbc2a5c8984d5c9de1ff5dceef4817c95c0aabd9d6d3886b3e"
+      }
+    },
+    {
+      "slug": "garden-routes",
+      "baseName": "rezero-garden-routes",
+      "description": "Compare fictional estate garden routes by preset walking distance, including a user-chosen stop.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "paths",
+          "element": "g"
+        },
+        {
+          "id": "places",
+          "element": "g"
+        },
+        {
+          "id": "distance",
+          "element": "p"
+        },
+        {
+          "id": "route",
+          "element": "select",
+          "options": [
+            {
+              "value": "direct"
+            },
+            {
+              "value": "fountain"
+            },
+            {
+              "value": "orchard"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-routes/garden-routes.js": "a99a45287601f3af84176eaf34df79c0b13f5601111f3d093efc9030eb5f78f8",
+        "garden-routes/garden-routes.css": "93fcd9ce083c3471fd92bf2a2da3eef91916010a0f173f89d03c75d1a6dd324f"
+      }
+    },
+    {
+      "slug": "guest-table",
+      "baseName": "rezero-guest-table",
+      "description": "Divide fictional guests evenly between tables, with leftover guests assigned one at a time.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tables",
+          "element": "div"
+        },
+        {
+          "id": "guests",
+          "element": "input",
+          "type": "range",
+          "value": "17",
+          "min": "1",
+          "max": "40"
+        },
+        {
+          "id": "tables-count",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "1",
+          "max": "6"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "guest-table/guest-table.js": "88cd218a11bc69be450a262419285db40ba8b1d42bde97e9bcd9dcbc65f66c9a",
+        "guest-table/guest-table.css": "5019b9bb0264c78947cafea9f25a1966cf38e948a8cb8b98057c6d4afc0c0caa"
+      }
+    },
+    {
+      "slug": "hour-cards",
+      "baseName": "rezero-hour-cards",
+      "description": "Allocate a peaceful fictional day into hour blocks, show overlap and remove bookings.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "hours",
+          "element": "div"
+        },
+        {
+          "id": "entries",
+          "element": "div"
+        },
+        {
+          "id": "activity",
+          "element": "input",
+          "value": "Garden",
+          "maxlength": "35"
+        },
+        {
+          "id": "start",
+          "element": "select",
+          "options": [
+            {
+              "value": "9"
+            },
+            {
+              "value": "10"
+            },
+            {
+              "value": "11"
+            },
+            {
+              "value": "12"
+            },
+            {
+              "value": "13"
+            },
+            {
+              "value": "14"
+            }
+          ]
+        },
+        {
+          "id": "duration",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "hour-cards/hour-cards.js": "cab4cf4d9d4d117a834d798d6ef8ca45b79e24e1b84ca9329a1c0c2a1b1ee967",
+        "hour-cards/hour-cards.css": "db3bd2f97518f6c964dbf3888d0ed5c359ed075457c08f67e07bf5eb6f398b55"
+      }
+    },
+    {
+      "slug": "itinerary-clock",
+      "baseName": "rezero-itinerary-clock",
+      "description": "Calculate a fictional trip arrival from departure, travel duration and selected stop time.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "arrival",
+          "element": "p"
+        },
+        {
+          "id": "duration",
+          "element": "p"
+        },
+        {
+          "id": "departure",
+          "element": "input",
+          "type": "time",
+          "value": "09:00"
+        },
+        {
+          "id": "travel",
+          "element": "input",
+          "type": "range",
+          "value": "90",
+          "min": "15",
+          "max": "240"
+        },
+        {
+          "id": "stop",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "0",
+          "max": "90"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "itinerary-clock/itinerary-clock.js": "48e6a745f9ac74fec6e51b3e192245bccbcec9862b16938e88851f4f5638fa8e",
+        "itinerary-clock/itinerary-clock.css": "f5e8859700bb4bd626c7413cb5067c170163a15f465e7e43fa1d828130a726c2"
+      }
+    },
+    {
+      "slug": "library-catalog",
+      "baseName": "rezero-library-catalog",
+      "description": "Filter fictional estate library titles by genre and publication era, and see the exact match count.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "catalog",
+          "element": "div"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "genre",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Art"
+            },
+            {
+              "value": "Travel"
+            },
+            {
+              "value": "Stars"
+            }
+          ]
+        },
+        {
+          "id": "era",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Ancient"
+            },
+            {
+              "value": "Recent"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "library-catalog/library-catalog.js": "3536c3c9a10553f13f59fdc42281f705f3f18ad4f7d8b86d1185e89f671b6137",
+        "library-catalog/library-catalog.css": "853aedf885c30eecf84a5204c50c13ef2ed1eb2307ee8a4c53728c6fca1b88b8"
+      }
+    },
+    {
+      "slug": "memory-journal",
+      "baseName": "rezero-memory-journal",
+      "description": "Write fictional estate notes, keep them in chronological order and download a local plain text journal.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notes",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Tea on the terrace",
+          "maxlength": "45"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "maxlength": "200",
+          "value": "A peaceful afternoon."
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "memory-journal/memory-journal.js": "a8c0a241b4ff7c01fb3a96f6e59a7e7ffad037194be2b0fa8c10a633d6667fe1",
+        "memory-journal/memory-journal.css": "dcaad8e35803caeab6ab3b0e4bd9711b9c7aa1560920ca238a4969e6899cdca0"
+      }
+    },
+    {
+      "slug": "pattern-cards",
+      "baseName": "rezero-pattern-cards",
+      "description": "Select the missing symbol in a decorative repeating card sequence and get a deterministic result.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pattern",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "choices",
+          "element": "div"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pattern-cards/pattern-cards.js": "178a616694d8bb3b1563c553f4eb928b19ce8254b43577d868683e6b704de050",
+        "pattern-cards/pattern-cards.css": "2539e2f3e93b285ec3fe226f2cd3941c67954e56b5ab304b35efcda9bd0f6a8e"
+      }
+    },
+    {
+      "slug": "place-cards",
+      "baseName": "rezero-place-cards",
+      "description": "Assign fictional estate guests to numbered place cards, reject duplicate names and release places.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "places",
+          "element": "div"
+        },
+        {
+          "id": "guest",
+          "element": "select",
+          "options": [
+            {
+              "value": "Guest A"
+            },
+            {
+              "value": "Guest B"
+            },
+            {
+              "value": "Guest C"
+            },
+            {
+              "value": "Guest D"
+            },
+            {
+              "value": "Guest E"
+            }
+          ],
+          "optionDomainNote": "Consumer-owned distinct fictional names; neutral examples only."
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "place-cards/place-cards.js": "996fd52010589ce6e3d153ffdc976cd2eb9adfe1afc88f5229fe923ed1184b52",
+        "place-cards/place-cards.css": "0b5ac2439cc03250ad1909fcfb3e3ccd1ffcd2f2de4f17075f0748cc9aae16a4"
+      }
+    },
+    {
+      "slug": "pressed-flower",
+      "baseName": "rezero-pressed-flower",
+      "description": "Make a decorative pressed-flower page with adjustable petals, leaf placement and color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "flower-art",
+          "element": "svg",
+          "viewbox": "0 0 260 240",
+          "aria-label": "Decorative illustrated flower"
+        },
+        {
+          "id": "petals",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "4",
+          "max": "12"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#9c80c9"
+            },
+            {
+              "value": "#d19cae"
+            },
+            {
+              "value": "#d8c79d"
+            }
+          ]
+        },
+        {
+          "id": "leaves",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pressed-flower/pressed-flower.js": "10307b7e7ae65dcb1fb40678ca4b15ca0619fe0d371edaf22e9915906c8dd084",
+        "pressed-flower/pressed-flower.css": "853aedf885c30eecf84a5204c50c13ef2ed1eb2307ee8a4c53728c6fca1b88b8"
+      }
+    },
+    {
+      "slug": "ribbon-rosette",
+      "baseName": "rezero-ribbon-rosette",
+      "description": "Build a decorative ribbon rosette by varying loops, length and alternating color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "rosette",
+          "element": "svg",
+          "viewbox": "0 0 260 260",
+          "aria-label": "Decorative ribbon pattern"
+        },
+        {
+          "id": "loops",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "3",
+          "max": "16"
+        },
+        {
+          "id": "length",
+          "element": "input",
+          "type": "range",
+          "value": "60",
+          "min": "25",
+          "max": "95"
+        },
+        {
+          "id": "alternate",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ribbon-rosette/ribbon-rosette.js": "0fd3c5fddd2e3e0b80cce09f08a05d37cd4cbc82e0fd5c2cc34f43470df99816",
+        "ribbon-rosette/ribbon-rosette.css": "853aedf885c30eecf84a5204c50c13ef2ed1eb2307ee8a4c53728c6fca1b88b8"
+      }
+    },
+    {
+      "slug": "spine-sort",
+      "baseName": "rezero-spine-sort",
+      "description": "Sort colorful fictional book spines by height or alphabetical title; change the display direction.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shelf",
+          "element": "div"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "title"
+            },
+            {
+              "value": "height"
+            }
+          ]
+        },
+        {
+          "id": "reverse",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "spine-sort/spine-sort.js": "35a0096a54d99cf1a5a3c0cd6bfeaeecd9c6730a0719936c7a872aef8f6ca39d",
+        "spine-sort/spine-sort.css": "bd53a31fad9c48c9889cfa112b2b972c218541d4d2ebed0986ef2b196252056c"
+      }
+    },
+    {
+      "slug": "stained-glass",
+      "baseName": "rezero-stained-glass",
+      "description": "Color individual geometric window cells using a palette, mirror each stroke optionally and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "glass",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#9c83c8"
+            },
+            {
+              "value": "#7597c5"
+            },
+            {
+              "value": "#c8a868"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "stained-glass/stained-glass.js": "045c417fd1602c08ac45c488da2c838fb412063a41489cc1d448adabc0a9315e",
+        "stained-glass/stained-glass.css": "97a7a450de864aeb5df19a1350f5e6b0fa683fcc872329f2a9c900b7eab0710b"
+      }
+    },
+    {
+      "slug": "star-calendar",
+      "baseName": "rezero-star-calendar",
+      "description": "Toggle decorative stars in a 3×3 calendar cross puzzle; pressing one square flips its orthogonal neighbors.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "calendar",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-calendar/star-calendar.js": "4ee95009308bfb1bbb3496ae9acd356cb5ed0446fcce5fda3a6f455f89c1627f",
+        "star-calendar/star-calendar.css": "6d3c6eaf4931729e0599c3ceab25f0924e4fcba2aa2223ececc4a8caff82c791"
+      }
+    },
+    {
+      "slug": "tea-tray",
+      "baseName": "rezero-tea-tray",
+      "description": "Arrange fictional decorative cups on a tray, choose a porcelain motif, and count empty positions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tray",
+          "element": "div"
+        },
+        {
+          "id": "pattern",
+          "element": "select",
+          "options": [
+            {
+              "value": "Silver"
+            },
+            {
+              "value": "Violet"
+            },
+            {
+              "value": "Gold"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tea-tray/tea-tray.js": "ba251f46e3c94ed923addd94824bc6c5b9dfc703d00d7bb1a354109a2f389d08",
+        "tea-tray/tea-tray.css": "faafaaf4f7689efdb62d6208b98042557c74aca5d22e86a9fbf7c1aa077039ad"
+      }
+    },
+    {
+      "slug": "terrace-planter",
+      "baseName": "rezero-terrace-planter",
+      "description": "Place fictional decorative flowers in six terrace planters; update color pattern and clear each position.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "planters",
+          "element": "div"
+        },
+        {
+          "id": "flower",
+          "element": "select",
+          "options": [
+            {
+              "value": "violet"
+            },
+            {
+              "value": "rose"
+            },
+            {
+              "value": "white"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "terrace-planter/terrace-planter.js": "4c7507317de3559e656241369d3147eb3072ba2edf45d2e87e57cb35690363f9",
+        "terrace-planter/terrace-planter.css": "d578cc9882d47b821e2668c2a044aef015949db52ad88843ee3f3e867a233d41"
+      }
+    },
+    {
+      "slug": "travel-packing",
+      "baseName": "rezero-travel-packing",
+      "description": "Allocate fictional luggage points across sample travel belongings while preserving a maximum capacity.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pack",
+          "element": "div"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "value": "0",
+          "max": "12"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "3",
+              "label": "Books · 3"
+            },
+            {
+              "value": "2",
+              "label": "Blanket · 2"
+            },
+            {
+              "value": "1",
+              "label": "Notebook · 1"
+            }
+          ],
+          "optionDomainNote": "The script reads the selected label before the middle dot; keep the label/value pair."
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "travel-packing/travel-packing.js": "a372867d4714149f3e583c439aa8f57ab3f3a2b573a48e170ed5d68c3aeb5235",
+        "travel-packing/travel-packing.css": "853aedf885c30eecf84a5204c50c13ef2ed1eb2307ee8a4c53728c6fca1b88b8"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Place Cards uses neutral consumer-owned guest options; Travel Packing documents exact selected text/value pairs. All calendar, garden route and travel models are fictional arithmetic, not real navigation or health/clinical records, and no media/audio/music. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
