@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/rezero-itinerary-clock",
   "version": "0.1.0",
+  "private": true,
   "description": "Calculate a fictional trip arrival from departure, travel duration and selected stop time.",
   "license": "MIT",
   "files": [
