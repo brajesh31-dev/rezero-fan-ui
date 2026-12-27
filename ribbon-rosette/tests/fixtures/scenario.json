@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "component": "ribbon-rosette",
+  "scenario": "Source-specific Ribbon Rosette native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "8 LOOPS"
+    },
+    {
+      "kind": "count",
+      "selector": "#rosette ellipse",
+      "expected": 8
+    },
+    {
+      "kind": "count",
+      "selector": "#rosette circle",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#loops",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 LOOPS"
+        },
+        {
+          "kind": "count",
+          "selector": "#rosette ellipse",
+          "expected": 10
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#alternate"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#rosette ellipse:nth-child(2)",
+          "name": "fill",
+          "expected": "#a38bc8"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 LOOPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#length",
+        "value": "80"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#rosette ellipse:first-child",
+          "name": "ry",
+          "expected": "40"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 LOOPS"
+        }
+      ]
+    }
+  ]
+}
