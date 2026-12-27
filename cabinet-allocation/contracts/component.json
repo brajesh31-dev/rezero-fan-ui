@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "component": "cabinet-allocation",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "cabinet-allocation.js",
+    "style": "cabinet-allocation.css",
+    "art": "assets/cabinet-allocation.webp",
+    "sha256": {
+      "index.html": "5375d34a0959a2cf92444ba4f6c87f1d3ee96f81a5ac11335d0345e46b6f9832",
+      "cabinet-allocation.js": "ba468b88ae73ecfacbdad7fb0c1e02585456ef44dce3d3d31a7a9ee697ab46a8",
+      "cabinet-allocation.css": "df5785a6af8c94cdec770663fa9ac91b00688fe172c1d2a9f9667e8cf089efa6",
+      "assets/cabinet-allocation.webp": "7c436775e6565baa4171b9ff3dc0335706ed2cc31a7b742f637a303b44765a2f"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-cabinet-allocation",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#scroll",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "scroll"
+      }
+    },
+    {
+      "selector": "#cabinet",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "cabinet",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#cabinet",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "cabinet",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Six empty mock drawers. Click empty stores selected scroll only if not elsewhere; duplicate rejected. Click occupied clears regardless selection. Clear resets all. Summary nonempty count; old rejection status may persist after valid redraw. No actual access/storage or archive."
+}
