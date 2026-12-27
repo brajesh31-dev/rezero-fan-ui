@@ -1,0 +1,55 @@
+{
+  "component": "guest-table",
+  "baseline": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "package": "@brajesh31-dev/rezero-guest-table",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "guests": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "40",
+        "value": "17"
+      }
+    },
+    "tables-count": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "6",
+        "value": "4"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "tables": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "guests": "input: fictional count",
+    "tables-count": "input: fictional group count"
+  },
+  "runtime": "guest-table.js",
+  "illustration": "assets/guest-table.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
