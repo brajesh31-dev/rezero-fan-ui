@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "library-catalog",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "library-catalog.js",
+    "style": "library-catalog.css",
+    "art": "assets/library-catalog.webp",
+    "sha256": {
+      "index.html": "c04372654693d9b9484509102e13bf628e0281037e951162c88e707ed966447c",
+      "library-catalog.js": "3536c3c9a10553f13f59fdc42281f705f3f18ad4f7d8b86d1185e89f671b6137",
+      "library-catalog.css": "853aedf885c30eecf84a5204c50c13ef2ed1eb2307ee8a4c53728c6fca1b88b8",
+      "assets/library-catalog.webp": "50df0ea85fc5c42648730c0f55b034c4e4edacd5fab5f80a846f7c42cf2dac8f"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-library-catalog",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#query",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "query",
+        "type": "search"
+      }
+    },
+    {
+      "selector": "#genre",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "genre"
+      }
+    },
+    {
+      "selector": "#era",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "era"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#catalog",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "catalog",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Five fixed invented title/genre/era tuples. Query lowercase untrimmed matches title only; genre and era combine AND. All clears selected dimension only, query stays. Zero result valid, order original. No external book lookup, real loan or travel."
+}
