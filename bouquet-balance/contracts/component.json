@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "component": "bouquet-balance",
+  "baselineCommit": "8ac20fddfea745fbcb812569e0fe14d0b3fd2a5f",
+  "source": {
+    "entry": "index.html",
+    "script": "bouquet-balance.js",
+    "style": "bouquet-balance.css",
+    "art": "assets/bouquet-balance.webp",
+    "sha256": {
+      "index.html": "57784cfdf57307d7f290d128cd3faf9b53d685e017fc90a51a5becb2d7dc9f31",
+      "bouquet-balance.js": "9ba66c86b60f22a02d85f07e10dc6ddb976431b5b085b5c071d36cb840c140b3",
+      "bouquet-balance.css": "0143988cdff71e7d075221b81b0e623f5880552bf9e9513df55a0536c9e5ae05",
+      "assets/bouquet-balance.webp": "18316be21a3e7d73c85bb4c976ec592975fd24cc80cf82a71a386b8ed8734cd0"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/rezero-bouquet-balance",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "a",
+        "type": "range",
+        "min": "0",
+        "max": "8"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "b",
+        "type": "range",
+        "min": "0",
+        "max": "8"
+      }
+    },
+    {
+      "selector": "#c",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "c",
+        "type": "range",
+        "min": "0",
+        "max": "8"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#bouquet",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "bouquet",
+        "class": "bouquet"
+      }
+    },
+    {
+      "selector": "#total",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "total",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Three native ranges 0–8 produce decorative repeated flower glyphs by category and sum total. Summary preserves category counts in source order. Zero yields no glyphs but valid zero text. No botanical identification, horticulture, production or export."
+}
