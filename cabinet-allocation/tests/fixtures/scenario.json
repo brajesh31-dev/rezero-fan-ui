@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "component": "cabinet-allocation",
+  "sourceSha256": "ba468b88ae73ecfacbdad7fb0c1e02585456ef44dce3d3d31a7a9ee697ab46a8",
+  "scenario": "Six empty mock drawers. Click empty stores selected scroll only if not elsewhere; duplicate rejected. Click occupied clears regardless selection. Clear resets all. Summary nonempty count; old rejection status may persist after valid redraw. No actual access/storage or archive.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/6 USED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Drawer 1: Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 USED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Drawer 2: Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Scroll already stored"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#scroll",
+        "value": "Garden"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 USED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Drawer 2: Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 USED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Drawer 1: Atlas"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 USED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 USED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
