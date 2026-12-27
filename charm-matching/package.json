@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/rezero-charm-matching",
   "version": "0.1.0",
+  "private": true,
   "description": "Reveal decorative charm cards in pairs, match four symbols and reset or hide unmatched cards.",
   "license": "MIT",
   "files": [
