@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "bouquet-balance",
+  "sourceSha256": "9ba66c86b60f22a02d85f07e10dc6ddb976431b5b085b5c071d36cb840c140b3",
+  "scenario": "Three native ranges 0–8 produce decorative repeated flower glyphs by category and sum total. Summary preserves category counts in source order. Zero yields no glyphs but valid zero text. No botanical identification, horticulture, production or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#total",
+      "expected": "9 flowers"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "6 flowers"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "2 flowers"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "0 flowers"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 / 0 / 0"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
