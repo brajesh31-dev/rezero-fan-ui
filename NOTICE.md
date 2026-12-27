@@ -1,0 +1,5 @@
+# Original software and illustration rights
+
+Re:ZERO Twilight Estate Archive independent unofficial fan project; no affiliation or endorsement. Original software MIT only; underlying anime identities, marks, property and fan-inspired illustrations excluded from software grant. Original 26 illustrations and artwork-bearing source archived locally, not public registry permission.
+
+New strict proposed v0.1.0 contains 24 eligible generic original JS/CSS plus umbrella, approved code-focused docs/license/metadata. Retrospective Journal held because named runtime and fixed CSS WebP, no rewriting for eligibility. Place Cards generic JS accepts host-owned options; original named source HTML excluded. No all-source or replacement artwork, HTML, examples, new source declarations, protected data, audio/music, media, dependency/tooling in strict package. Consumers supply cleared presentation. Baseline source manifest version is not public package presence. No public npm staging now. No clinical advice, records, real travel/navigation, booking, communications or actual export. [Packages](docs/PACKAGES.md), [Security](SECURITY.md).
